@@ -4,7 +4,8 @@
 
 We make mental health easier by giving you the softest possible first step: a plush you can hold, that opens an app that meets you where you are — before you're ready for anything harder.
 
-**[bemellou.com](https://bemellou.com)** · Launching **May 28, 2026** · 800+ on the waitlist
+**Live now at [chubiez.app](https://chubiez.app)** (pre-launch iteration) → [bemellou.com](https://bemellou.com) at launch
+**Launching:** May 28, 2026 · **800+ on the waitlist** · **$6K organic pre-launch revenue**
 
 ---
 
@@ -20,25 +21,27 @@ We're not a therapy platform. We're not crisis care. We're a community-rooted we
 
 ## What we ship
 
-We build our own internal tools for acquisition, research, and ops. Most live in private repos because the strategy is part of our edge. The surfaces below are what we describe publicly.
+Six in-production internal tools across acquisition, research, ops, and the product itself. Most code lives in private repos — strategy is part of our edge — but the surfaces are visible.
 
 | Repo | Status | What it does |
 |---|---|---|
-| [`bemellou`](https://github.com/bemellou/bemellou) | public | Org overview + how we think about building |
-| `bemellou-app` | internal | The product — React + TypeScript + Vite, wrapped with Capacitor for iOS + Android |
-| `bemellou-engine` | internal | Acquisition + research engine. Drafts replies behind a manual gate. Aggregates topic signal |
+| [`bemellou`](https://github.com/bemellou/bemellou) | public | Org overview |
+| `bemellou-app` | internal | The product. Live at [chubiez.app](https://chubiez.app). React + TypeScript + Vite + Capacitor for iOS + Android |
+| `bemellou-engine` | internal | Acquisition + research engine. Drafts replies behind a manual approval gate. Aggregates topic signal into research |
 | `bemellou-funding-bot` | internal | Surfaces accelerators, fellowships, grants, competitions for early-stage consumer wellness |
 | [`bemellou-youtube-finder`](https://github.com/bemellou/bemellou-youtube-finder) | public | YouTube creator discovery + qualification |
 | [`bemellou-uni-pipeline`](https://github.com/bemellou/bemellou-uni-pipeline) | public | University partnership tracker |
-| [`bemellou-command-center`](https://github.com/bemellou/bemellou-command-center) | public | Internal ops dashboard — metrics in one place |
-| [`press-kit`](https://github.com/bemellou/press-kit) | public | Logos, product photos, brand colors — open for partners + press |
+| [`bemellou-command-center`](https://github.com/bemellou/bemellou-command-center) | public | Internal ops dashboard |
+| [`press-kit`](https://github.com/bemellou/press-kit) | public | Logos, product photos, brand colors |
 | [`jobs`](https://github.com/bemellou/jobs) | public | Open roles. We're hiring. |
 
 ---
 
 ## How we build
 
-We're a small team using AI agents as multipliers. The CEO writes specifications; agents ship code. Most of our internal tools were built by one person directing one or more AI coding agents. That model is fast, but it requires writing specs that don't fall apart when the agent reads them.
+A small team using AI agents as multipliers. The CEO writes specifications; agents ship code. The internal tools above were each built by one person directing one or more AI coding agents (Claude Code, Cursor, OpenHands). The app — three weeks, zero prior coding experience.
+
+The model is fast — but only if your specs don't fall apart when the agent reads them.
 
 We keep the strategic layer — prompts, configurations, methodology — internal. What we share publicly is what we *are*, not how we get there.
 
@@ -46,10 +49,10 @@ We keep the strategic layer — prompts, configurations, methodology — interna
 
 ## Team
 
-Five founders + one clinical lead, building from Northwestern's [The Garage](https://thegarage.northwestern.edu) and remote.
+Five founders + one clinical lead, building from Northwestern's [The Garage](https://thegarage.northwestern.edu) and remote across Chicago, Caracas, Madrid, and Miami.
 
-- **Rodrigo Arismendi** — CEO & CTO ([@roarismendio-jpg](https://github.com/roarismendio-jpg))
-- **Jose Loreto Arismendi** — CSO (founder of Black Forest Supplements, $25M+ rev)
+- **Rodrigo Arismendi** — CEO & CTO. NU '29, Math + Econ, GPA 3.96. ([@roarismendio-jpg](https://github.com/roarismendio-jpg))
+- **Jose Loreto Arismendi** — CSO. Founder of Black Forest Supplements ($25M+ revenue).
 - **Joseito (Jose Nunez)** — COO
 - **Eugenia Torbar** — CMO
 - **Juan Bautista Arismendi** — CFO
@@ -59,7 +62,8 @@ Five founders + one clinical lead, building from Northwestern's [The Garage](htt
 
 ## Get in touch
 
-- Website → [bemellou.com](https://bemellou.com)
+- Live → [chubiez.app](https://chubiez.app)
+- Site → [bemellou.com](https://bemellou.com)
 - Press / partners → [press-kit](https://github.com/bemellou/press-kit)
 - Hiring → [jobs](https://github.com/bemellou/jobs)
 - Reach out → rodrigo@chubiez.com (Bemellou domain transition in progress)
