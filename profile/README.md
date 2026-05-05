@@ -4,7 +4,7 @@
 
 We make mental health easier by giving you the softest possible first step: a plush you can hold, that opens an app that meets you where you are — before you're ready for anything harder.
 
-**[bemellou.com](https://bemellou.com)** · Launching **May 28, 2026** · 800+ on the waitlist · 6 active products in this org
+**[bemellou.com](https://bemellou.com)** · Launching **May 28, 2026** · 800+ on the waitlist
 
 ---
 
@@ -18,30 +18,29 @@ We're not a therapy platform. We're not crisis care. We're a community-rooted we
 
 ---
 
-## What's in this org
+## What we ship
 
-We ship our own internal tools, in the open. Each runs in production and powers a real part of how we operate.
+We build our own internal tools for acquisition, research, and ops. Most live in private repos because the strategy is part of our edge. The surfaces below are what we describe publicly.
 
-| Repo | What it does |
-|---|---|
-| [`bemellou`](https://github.com/bemellou/bemellou) | Org overview + how we think about building |
-| [`bemellou-app`](https://github.com/bemellou/bemellou-app) | The product — React + TypeScript + Vite, wrapped with Capacitor for iOS + Android |
-| [`bemellou-engine`](https://github.com/bemellou/bemellou-engine) | Acquisition + research engine. Reads Reddit, drafts replies (manual gate), aggregates topic signal |
-| [`bemellou-funding-bot`](https://github.com/bemellou/bemellou-funding-bot) | Surfaces accelerators, fellowships, grants, competitions for early-stage consumer wellness |
-| [`bemellou-youtube-finder`](https://github.com/bemellou/bemellou-youtube-finder) | YouTube creator discovery + qualification (audience, engagement, content fit) |
-| [`bemellou-uni-pipeline`](https://github.com/bemellou/bemellou-uni-pipeline) | University partnership tracker — wellness offices, clinical programs, student bodies |
-| [`bemellou-command-center`](https://github.com/bemellou/bemellou-command-center) | Internal ops dashboard — metrics in one place |
-| [`specs`](https://github.com/bemellou/specs) | The prompts + specifications we feed our AI agents to build |
-| [`press-kit`](https://github.com/bemellou/press-kit) | Logos, product photos, brand colors — open for partners + press |
-| [`jobs`](https://github.com/bemellou/jobs) | Open roles. We're hiring. |
+| Repo | Status | What it does |
+|---|---|---|
+| [`bemellou`](https://github.com/bemellou/bemellou) | public | Org overview + how we think about building |
+| `bemellou-app` | internal | The product — React + TypeScript + Vite, wrapped with Capacitor for iOS + Android |
+| `bemellou-engine` | internal | Acquisition + research engine. Drafts replies behind a manual gate. Aggregates topic signal |
+| `bemellou-funding-bot` | internal | Surfaces accelerators, fellowships, grants, competitions for early-stage consumer wellness |
+| [`bemellou-youtube-finder`](https://github.com/bemellou/bemellou-youtube-finder) | public | YouTube creator discovery + qualification |
+| [`bemellou-uni-pipeline`](https://github.com/bemellou/bemellou-uni-pipeline) | public | University partnership tracker |
+| [`bemellou-command-center`](https://github.com/bemellou/bemellou-command-center) | public | Internal ops dashboard — metrics in one place |
+| [`press-kit`](https://github.com/bemellou/press-kit) | public | Logos, product photos, brand colors — open for partners + press |
+| [`jobs`](https://github.com/bemellou/jobs) | public | Open roles. We're hiring. |
 
 ---
 
 ## How we build
 
-We're a small team using AI agents as multipliers. The CEO writes specifications; agents ship code. Most of our internal tools were built by one person directing one or more AI coding agents. That model is fast, but it requires writing specs that don't fall apart when the agent reads them. The [`specs`](https://github.com/bemellou/specs) repo is a sample of how we do that.
+We're a small team using AI agents as multipliers. The CEO writes specifications; agents ship code. Most of our internal tools were built by one person directing one or more AI coding agents. That model is fast, but it requires writing specs that don't fall apart when the agent reads them.
 
-We open-source what we can — not because every line is reusable, but because the *way* we build is part of the company. Tooling shows how a team thinks.
+We keep the strategic layer — prompts, configurations, methodology — internal. What we share publicly is what we *are*, not how we get there.
 
 ---
 
